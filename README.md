@@ -9,7 +9,7 @@
 
 这两年几种主流路子我全都跑过一遍，踩的坑能写一本书。国内用户真正麻烦的地方，从来不是不会用 ChatGPT，而是卡在 **ChatGPT 充值 / 代充** 这道坎上——国内卡刷不动、支付页疯狂转圈、验证死活过不去、节点一换就被拒、第三方平台又不知道哪个靠谱。这篇就一次性把 2026 年还能走通的几种充值方式掰开揉碎讲清楚，让你少踩坑、少走弯路。
 
-如果你只想快速、稳妥地用支付宝或微信开通 ChatGPT Plus / Pro，我自己在用的是 <a href="https://cwx.aixufei.com/?utm_source=github01" target="_blank" rel="noopener">（爱续费：https://cwx.aixufei.com）</a>。
+如果你只想快速、稳妥地用支付宝或微信开通 ChatGPT Plus / Pro，我自己在用的是 <a href="https://cwx.aixufei.com/?utm_source=github01" target="_blank" rel="noopener">爱续费</a>
 
 ------
 
