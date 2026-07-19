@@ -9,7 +9,7 @@
 
 这两年几种主流路子我全都跑过一遍，踩的坑能写一本书。国内用户真正麻烦的地方，从来不是不会用 ChatGPT，而是卡在 **ChatGPT 充值 / 代充** 这道坎上——国内卡刷不动、支付页疯狂转圈、验证死活过不去、节点一换就被拒、第三方平台又不知道哪个靠谱。这篇就一次性把 2026 年还能走通的几种充值方式掰开揉碎讲清楚，让你少踩坑、少走弯路。
 
-如果你只想快速、稳妥地用支付宝或微信开通 ChatGPT Plus / Pro，我自己在用的是 <a href="https://cwx.aixufei.com/?utm_source=github01" target="_blank" rel="noopener">爱续费</a>
+如果你只想快速、稳妥地用支付宝或微信开通 ChatGPT Plus / Pro，我自己在用的是 <a href="https://cwx.aixufei.com/?utm_source=github01" target="_blank" rel="noopener">爱续费：cwx.aixufei.com</a>
 
 ------
 
@@ -102,7 +102,7 @@ GPT-5.6 已经在 2026 年 7 月 9 日正式公开发布，分批灰度放开。
 
 ⚠️ **选平台先认准三条，少一条都别碰：** 支付通道正规（支付宝 / 微信可追溯）+ 自助充值（不用交账号密码）+ 明确售后承诺（充值失败可退款）。别贪小红书、闲鱼那种极低价的盗刷黑充——十有八九这个月开、下个月就关店，真出了问题你连个人都找不到。一个长期稳定、有真实售后的平台，比省那几块钱重要得多。
 
-我自己跑过好几家，最稳、最省心、价格也最厚道的就是  <a href="https://cwx.aixufei.com/?utm_source=github01" target="_blank" rel="noopener">（爱续费：https://cwx.aixufei.com）</a>，一句话——**该有的都有，售后靠谱**：支持 ChatGPT Go / Plus / Pro / Codex 充值，支付宝 / 微信付人民币，自助充值不用交密码，平均 2–3 分钟到账，充值失败 100% 原路退款。并且他们还质保掉号。这是其它平台基本上不会提供的售后保障。
+我自己跑过好几家，最稳、最省心、价格也最厚道的就是 <a href="https://cwx.aixufei.com/?utm_source=github01" target="_blank" rel="noopener">爱续费：cwx.aixufei.com</a>，一句话——**该有的都有，售后靠谱**：支持 ChatGPT Go / Plus / Pro / Codex 充值，支付宝 / 微信付人民币，自助充值不用交密码，平均 2–3 分钟到账，充值失败 100% 原路退款。并且他们还质保掉号。这是其它平台基本上不会提供的售后保障。
 ![用过的靠谱的第三方直充平台]<img width="1422" height="821" alt="676e3065-2ebe-4bf6-8a90-394aec46ab5f" src="https://github.com/user-attachments/assets/c15ae84c-7364-401e-8bc4-aa15e638e96a" />
 
 
@@ -128,7 +128,7 @@ GPT-5.6 已经在 2026 年 7 月 9 日正式公开发布，分批灰度放开。
 ### 整个充值流程（支付宝 / 微信，几分钟搞定）
 
 1. 先确认自己的 ChatGPT 账号能正常登录。
-2. 打开 <a href="https://cwx.aixufei.com/?utm_source=github01" target="_blank" rel="noopener">爱续费</a>，选 Plus 或其他适合自己的套餐。
+2. 打开  <a href="https://cwx.aixufei.com/?utm_source=github01" target="_blank" rel="noopener">爱续费：cwx.aixufei.com</a>，选 Plus 或其他适合自己的套餐。
 3. 用支付宝或微信付款。
 4. 按提示提交一次性临时会话凭证（access_token，几小时后自动过期），平台自助识别你的账号——**整个过程不需要你的 ChatGPT 密码或邮箱验证码**。
 5. 等待开通结果，刷新 ChatGPT 页面确认 Plus 状态；保存订单号，长时间没变化时凭订单号联系售后。
