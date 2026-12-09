@@ -13,7 +13,7 @@
 
 如果没有海外信用卡，可以参考爱续费：
 
-**https://cwx.aixufei.com**
+**https://cwxaichong.com/**
 
 ---
 
@@ -89,7 +89,7 @@
 爱续费入口：
 
 ```text id="v2hcmx"
-https://cwx.aixufei.com
+https://cwxaichong.com/
 ```
 
 进入页面后，可以根据当前提供的方案选择 ChatGPT Plus、Pro、Codex 等相关服务。
@@ -148,7 +148,7 @@ https://cwx.aixufei.com
 
 查看当前可选方案：
 
-**https://cwx.aixufei.com**
+**https://cwxaichong.com/**
 
 ---
 
@@ -172,7 +172,7 @@ https://cwx.aixufei.com
 
 入口：
 
-**https://cwx.aixufei.com**
+**https://cwxaichong.com/**
 
 付款完成后建议保存：
 
@@ -200,7 +200,7 @@ https://cwx.aixufei.com
 
 如果只是希望尽快完成 ChatGPT Plus、Pro 或 Codex 开通，可以查看：
 
-**爱续费：https://cwx.aixufei.com**
+**爱续费：https://cwxaichong.com/**
 
 ---
 
@@ -232,7 +232,7 @@ https://cwx.aixufei.com
 
 如果没有海外信用卡，也不想研究虚拟卡，可以参考国内自助开通方式：
 
-**https://cwx.aixufei.com**
+**https://cwxaichong.com/**
 
 普通用户优先看 Plus，高频使用可以考虑 Pro，开发者则重点关注 Codex。
 
